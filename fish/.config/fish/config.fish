@@ -42,7 +42,8 @@ alias cdo='cd "$mobile_documents/iCloud~md~obsidian/Documents"'
 
 # ---- BREW ----
 
-alias brewup='brew update && brew upgrade'
+alias brewup='brew update && brew upgrade --greedy'
+alias brewuprune='brewup && brew cleanup --prune=all'
 alias brewin='brew install'
 alias brewinc='brew install --cask'
 
