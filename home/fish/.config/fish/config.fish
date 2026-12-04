@@ -1,53 +1,14 @@
+# Environment and tool init.
+# Aliases and functions live in conf.d/ (loaded before this file, must not call binaries at load time).
+
 set fish_greeting ""
 
-# ---- PATH / ENV ----
+# Homebrew
+/opt/homebrew/bin/brew shellenv fish | source
 
-#bun
+# bun global packages
 set --export BUN_INSTALL "$HOME/.bun"
-set --export PATH $BUN_INSTALL/bin $PATH
+fish_add_path --path $BUN_INSTALL/bin
 
-# pipx
-set PATH $PATH $HOME/.local/bin
-
-# ---- TOOL INIT ----
-
-# pyenv
-if test -d ~/.pyenv
-    set -x PATH ~/.pyenv/bin $PATH
-    status --is-interactive; and . (pyenv init -|psub)
-end
-if functions -q pyenv-virtualenv-init
-    status --is-interactive; and pyenv virtualenv-init -
-end
-
-# ---- LSD ----
-
-alias ls='lsd'
-alias l='ls -l'
-alias la='ls -a'
-alias ll='ls -lh'
-alias lla='ls -lha'
-alias lt='ls --tree'
-
-# ---- DOCKER ----
-
-alias cls='colima start'
-alias clx='colima stop'
-
-# ---- iCloud ----
-
-set -g mobile_documents "$HOME/Library/Mobile Documents"
-alias cdi='cd "$mobile_documents/com~apple~CloudDocs"'
-alias cdo='cd "$mobile_documents/iCloud~md~obsidian/Documents"'
-
-# ---- BREW ----
-
-alias brewup='brew update && brew upgrade --greedy'
-alias brewuprune='brewup && brew cleanup --prune=all'
-alias brewin='brew install'
-alias brewinc='brew install --cask'
-
-# ---- DOCK ----
-
-alias add-dock-space='defaults write com.apple.dock persistent-apps -array-add \'{"tile-type"="spacer-tile";}\'; killall Dock'
-alias add-dock-small-space='defaults write com.apple.dock persistent-apps -array-add \'{"tile-type"="small-spacer-tile";}\'; killall Dock'
+# User-local binaries (e.g. Claude Code native installer)
+fish_add_path --path --append $HOME/.local/bin

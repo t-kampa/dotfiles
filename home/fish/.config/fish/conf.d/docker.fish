@@ -1,3 +1,8 @@
+# ---- COLIMA ----
+
+alias cls='colima start'
+alias clx='colima stop'
+
 # ---- DOCKER ----
 
 alias dc='docker compose'
