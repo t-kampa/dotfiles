@@ -52,3 +52,4 @@ cask "flux-app"                 # screen temperature adjuster
 cask "keka"                     # file archiver
 cask "shottr"                   # screenshot tool
 cask "thaw"                     # menu bar manager
+cask "vorssaint"                # menu bar toolkit: mixer, monitor, keep-awake, windows
