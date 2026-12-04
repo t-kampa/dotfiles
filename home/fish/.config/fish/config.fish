@@ -12,3 +12,8 @@ fish_add_path --path $BUN_INSTALL/bin
 
 # User-local binaries (e.g. Claude Code native installer)
 fish_add_path --path --append $HOME/.local/bin
+
+# zoxide (provides z / zi)
+if status --is-interactive; and type -q zoxide
+    zoxide init fish | source
+end

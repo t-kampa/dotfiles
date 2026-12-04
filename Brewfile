@@ -17,6 +17,7 @@ brew "fish"
 brew "lsd"
 brew "stow"
 brew "tree"
+brew "zoxide"                   # smarter cd (z / zi)
 
 # --- CLI: misc ---
 brew "exiftool"
