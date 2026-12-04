@@ -4,6 +4,7 @@ brew "gh"                       # GitHub CLI
 
 # --- CLI: containers & virtualization ---
 brew "docker"
+brew "docker-compose"           # used as standalone binary (docker-compose)
 brew "colima"                   # container runtime for macOS
 brew "ctop"                     # top-like interface for container metrics
 brew "lazydocker"               # terminal UI for docker and docker-compose

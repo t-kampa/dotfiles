@@ -3,13 +3,13 @@
 alias cls='colima start'
 alias clx='colima stop'
 
-# ---- DOCKER ----
+# ---- COMPOSE (standalone binary, no CLI plugin setup needed) ----
 
-alias dc='docker compose'
-alias dcu='docker compose up -d'
-alias dcd='docker compose down'
-alias dcr='docker compose restart'
-alias dcl='docker compose logs -f'
+alias dc='docker-compose'
+alias dcu='docker-compose up -d'
+alias dcd='docker-compose down'
+alias dcr='docker-compose restart'
+alias dcl='docker-compose logs -f'
 
 # ---- CONTAINERS ----
 
