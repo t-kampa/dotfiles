@@ -10,12 +10,14 @@ brew "ctop"                     # top-like interface for container metrics
 brew "lazydocker"               # terminal UI for docker and docker-compose
 
 # --- CLI: languages, package & version managers ---
+brew "bun"                      # JS runtime; global packages go to ~/.bun/bin
 brew "pnpm"
 
 # --- CLI: shell & system utilities ---
 brew "btop"
 brew "fish"
 brew "lsd"
+brew "ncdu"                     # disk usage analyzer
 brew "stow"
 brew "tree"
 brew "zoxide"                   # smarter cd (z / zi)
@@ -23,7 +25,6 @@ brew "zoxide"                   # smarter cd (z / zi)
 # --- CLI: misc ---
 brew "exiftool"
 brew "ffmpeg"
-brew "openjdk"
 brew "herdr"                    # terminal agent multiplexer
 
 # --- Casks: dev tools ---
@@ -43,6 +44,7 @@ cask "iina"
 cask "spotify"
 
 # --- Casks: system utilities ---
+cask "font-fira-code"
 cask "font-hack-nerd-font"
 cask "appcleaner"
 cask "clop"                     # image/video/clipboard optimiser
