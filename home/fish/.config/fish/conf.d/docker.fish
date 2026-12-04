@@ -34,7 +34,7 @@ function dstop
 end
 
 function dremove
-    set containers (docker ps -q)
+    set containers (docker ps -aq)
 
     if test -n "$containers"
         docker rm -f $containers
